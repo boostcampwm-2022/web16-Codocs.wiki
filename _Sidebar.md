@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/boostcampwm-2022/web16-Codocs/wiki">Home</a></h1>
+<h1><a href="https://github.com/boostcampwm-2022/web16-Codocs/wiki">Codocs</a></h1>
 <h1>👨‍👨‍👧‍👦 팀</h1>
 <ul>
   <li>
