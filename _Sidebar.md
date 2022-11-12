@@ -32,6 +32,7 @@
 - [Day2](https://github.com/boostcampwm-2022/web16-Codocs/wiki/1%EF%B8%8F%E2%83%A3-%5B11.08%5D-Week1-Day2-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [Day3](https://github.com/boostcampwm-2022/web16-Codocs/wiki/1%EF%B8%8F%E2%83%A3-%5B11.09%5D-Week1-Day3-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [Day4](https://github.com/boostcampwm-2022/web16-Codocs/wiki/1%EF%B8%8F%E2%83%A3-%5B11.10%5D-Week1-Day4-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [Day5](https://github.com/boostcampwm-2022/web16-Codocs/wiki/1%EF%B8%8F%E2%83%A3-%5B11.11%5D-Week1-Day5-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </details>
 
 <h1> 🐴 회고록 </h1>
@@ -40,5 +41,7 @@
 
 - [11.09](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%F0%9F%8C%9F-%5B11.09%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [11.10](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%F0%9F%8C%9F-%5B11.10%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+- [11.11](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%F0%9F%8C%9F-%5B11.11%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+- [주간 회고록](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%E2%9C%A8-%5B11.11%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 </details>
 
