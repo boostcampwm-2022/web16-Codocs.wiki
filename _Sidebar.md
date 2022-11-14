@@ -55,3 +55,9 @@
 - [주간 회고록](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%E2%9C%A8-%5B11.11%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 </details>
 
+<details>
+   <summary>2주차</summary>
+
+- [11.14](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%F0%9F%8C%9F-%5B11.14%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+</details>
+
