@@ -26,6 +26,7 @@
    <summary>2주차</summary>
 
 - [Day1](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%E2%98%80%EF%B8%8F-%5B11.14%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day2](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%E2%98%80%EF%B8%8F-%5B11.15%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 <h1> 💬 주간 회의록 </h1>
@@ -42,6 +43,7 @@
    <summary>2주차</summary>
 
 - [Day1 - 스프린트 계획](https://github.com/boostcampwm-2022/web16-Codocs/wiki/2%EF%B8%8F%E2%83%A3-%5B11.14%5D-Week2-Day1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [Day2](https://github.com/boostcampwm-2022/web16-Codocs/wiki/1%EF%B8%8F%E2%83%A3-%5B11.15%5D-Week2-Day2-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </details>
 
 
@@ -59,5 +61,6 @@
    <summary>2주차</summary>
 
 - [11.14](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%F0%9F%8C%9F-%5B11.14%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+- [11.15](https://github.com/boostcampwm-2022/web16-Codocs/wiki/%F0%9F%8C%9F-%5B11.15%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 </details>
 
